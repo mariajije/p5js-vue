@@ -3,5 +3,15 @@ import Dashboard from '../components/Dashboard.vue'
 
 export const router = createRouter({
   history: createWebHashHistory(import.meta.env.BASE_URL),
-  routes: [{ path: '/', name: 'Home', component: Dashboard }],
+  routes: [
+    {
+      path: '/',
+      component: Dashboard,
+      children: [
+        { path: '', redirect: { name: 'ejemplo-1' } },
+        { path: 'ejemplo-1', name: 'ejemplo-1', component: () => import('../components/EjemploUno.vue') },
+        { path: 'ejemplo-2', name: 'ejemplo-2', component: () => import('../components/EjemploDos.vue') },
+      ],
+    },
+  ],
 })
