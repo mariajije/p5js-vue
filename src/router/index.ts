@@ -11,6 +11,7 @@ export const router = createRouter({
         { path: '', redirect: { name: 'ejemplo-1' } },
         { path: 'ejemplo-1', name: 'ejemplo-1', component: () => import('../components/EjemploUno.vue') },
         { path: 'ejemplo-2', name: 'ejemplo-2', component: () => import('../components/EjemploDos.vue') },
+        { path: 'ejemplo-3', name: 'ejemplo-3', component: () => import('../components/EjemploTres.vue') },
       ],
     },
   ],

@@ -2,6 +2,7 @@
 const items = [
   { nombre: 'Ejemplo 1', ruta: 'ejemplo-1' },
   { nombre: 'Ejemplo 2', ruta: 'ejemplo-2' },
+  { nombre: 'Ejemplo 3', ruta: 'ejemplo-3' },
 ]
 
 </script>
