@@ -19,7 +19,7 @@ const { continens } = useP5((p) => {
     p.circle(positionX, 300, 150)
 
     positionX += incrementum.value
-    if (positionX > p.width + 75) positionX = -75
+    if (positionX > 925) positionX = -75
   }
 
   p.mousePressed = () => {

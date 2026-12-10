@@ -1,12 +1,9 @@
 <script setup lang="ts">
-import { useRoute } from 'vue-router'
-
 const items = [
   { nombre: 'Ejemplo 1', ruta: 'ejemplo-1' },
   { nombre: 'Ejemplo 2', ruta: 'ejemplo-2' },
 ]
 
-const route = useRoute()
 </script>
 
 <template>
@@ -32,9 +29,6 @@ const route = useRoute()
   </aside>
 
   <main class="ml-56 min-h-dvh bg-[#dfe5e7] px-5 pb-8 pt-20">
-    <h1 class="mb-6 text-2xl font-bold text-green-600">
-      {{ route.name === 'ejemplo-2' ? 'Ejemplo 2' : 'Ejemplo 1' }}
-    </h1>
     <RouterView />
   </main>
 </template>
